@@ -7,7 +7,7 @@ const axios = require('axios');
 const app = express();
 app.use(cors());
 
-const GITHUB_TOKEN = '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';
+const GITHUB_TOKEN = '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';
 const GIST_ID      = '8c2ad3d570131da6033cc30de748b928';
 const PORT         = process.env.PORT || 7001;
 
